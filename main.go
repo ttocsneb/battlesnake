@@ -45,9 +45,9 @@ func main() {
 	r := mux.NewRouter()
 
 	r.HandleFunc("/", HandleDetails)
-	r.HandleFunc("/start", HandleStart)
-	r.HandleFunc("/move", HandleMove)
-	r.HandleFunc("/end", HandleEnd)
+	r.HandleFunc("/start/", HandleStart)
+	r.HandleFunc("/move/", HandleMove)
+	r.HandleFunc("/end/", HandleEnd)
 
 	go PruneGamesProcess()
 
